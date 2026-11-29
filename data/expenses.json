@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-11-29T21:06:12.650Z",
+  "exportedAt": "2026-11-29T21:06:24.545Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "4d7e2091-716d-4cd9-8e79-5d9396df8087",
+      "date": "2026-11-29",
+      "name": "acme",
+      "category": "食品",
+      "amount": 50,
+      "createdAt": "2026-11-29T21:06:24.461Z",
+      "updatedAt": "2026-11-29T21:06:24.461Z"
+    },
     {
       "id": "2ba23e49-5efa-4901-a378-d25e66d83387",
       "date": "2026-11-29",
