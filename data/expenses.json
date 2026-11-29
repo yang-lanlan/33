@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-11-28T12:41:49.755Z",
+  "exportedAt": "2026-11-29T21:06:12.650Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "2ba23e49-5efa-4901-a378-d25e66d83387",
+      "date": "2026-11-29",
+      "name": "成都菜",
+      "category": "食品",
+      "amount": 50,
+      "createdAt": "2026-11-29T21:06:12.610Z",
+      "updatedAt": "2026-11-29T21:06:12.610Z"
+    },
     {
       "id": "bcf3e927-12dc-4a76-aec1-4ee7e63ddacd",
       "date": "2026-11-28",
