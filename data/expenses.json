@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-01T05:38:51.875Z",
+  "exportedAt": "2026-12-01T05:38:58.972Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "8bd14fd5-e6d2-4348-a353-ffefd58e315e",
+      "date": "2026-12-01",
+      "name": "兰蔻",
+      "category": "健康",
+      "amount": 75,
+      "createdAt": "2026-12-01T05:38:58.885Z",
+      "updatedAt": "2026-12-01T05:38:58.885Z"
+    },
     {
       "id": "7df6a2f7-620b-4589-9446-c112d0029a2f",
       "date": "2026-12-01",
