@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-01T05:38:35.174Z",
+  "exportedAt": "2026-12-01T05:38:51.875Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "7df6a2f7-620b-4589-9446-c112d0029a2f",
+      "date": "2026-12-01",
+      "name": "雅诗兰黛",
+      "category": "健康",
+      "amount": 103,
+      "createdAt": "2026-12-01T05:38:51.791Z",
+      "updatedAt": "2026-12-01T05:38:51.791Z"
+    },
     {
       "id": "684eec37-8fba-496e-882f-2db7583435e9",
       "date": "2026-12-01",
