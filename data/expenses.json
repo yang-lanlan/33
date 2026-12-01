@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-01T05:35:34.870Z",
+  "exportedAt": "2026-12-01T05:36:34.888Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "b636449b-cd29-47cd-b563-22bb25bf2e87",
+      "date": "2026-12-01",
+      "name": "纸巾",
+      "category": "百货",
+      "amount": 146,
+      "createdAt": "2026-12-01T05:36:34.805Z",
+      "updatedAt": "2026-12-01T05:36:34.805Z"
+    },
     {
       "id": "3a3cad09-ea69-457e-bdee-668e76199d44",
       "date": "2026-12-01",
