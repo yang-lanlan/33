@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-01T05:35:19.583Z",
+  "exportedAt": "2026-12-01T05:35:34.870Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "3a3cad09-ea69-457e-bdee-668e76199d44",
+      "date": "2026-12-01",
+      "name": "维尼",
+      "category": "百货",
+      "amount": 23,
+      "createdAt": "2026-12-01T05:35:34.788Z",
+      "updatedAt": "2026-12-01T05:35:34.788Z"
+    },
     {
       "id": "cc8beba6-56d7-4518-b92d-746f1a897017",
       "date": "2026-12-01",
