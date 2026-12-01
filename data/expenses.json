@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-11-29T21:06:24.545Z",
+  "exportedAt": "2026-12-01T04:54:43.145Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "f4cb572f-b5f2-4c92-9f7e-2713d0664c48",
+      "date": "2026-11-30",
+      "name": "lululemon",
+      "category": "衣物",
+      "amount": 186,
+      "createdAt": "2026-12-01T04:54:43.060Z",
+      "updatedAt": "2026-12-01T04:54:43.060Z"
+    },
     {
       "id": "4d7e2091-716d-4cd9-8e79-5d9396df8087",
       "date": "2026-11-29",
