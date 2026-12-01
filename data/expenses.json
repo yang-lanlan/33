@@ -1,16 +1,7 @@
 {
-  "exportedAt": "2026-12-01T05:40:53.869Z",
+  "exportedAt": "2026-12-01T05:41:07.525Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
-    {
-      "id": "8bd14fd5-e6d2-4348-a353-ffefd58e315e",
-      "date": "2026-12-01",
-      "name": "兰蔻",
-      "category": "健康",
-      "amount": 75,
-      "createdAt": "2026-12-01T05:38:58.885Z",
-      "updatedAt": "2026-12-01T05:38:58.885Z"
-    },
     {
       "id": "7df6a2f7-620b-4589-9446-c112d0029a2f",
       "date": "2026-12-01",
@@ -46,6 +37,15 @@
       "amount": 16,
       "createdAt": "2026-12-01T05:35:19.501Z",
       "updatedAt": "2026-12-01T05:35:19.501Z"
+    },
+    {
+      "id": "8bd14fd5-e6d2-4348-a353-ffefd58e315e",
+      "date": "2026-11-30",
+      "name": "兰蔻",
+      "category": "健康",
+      "amount": 75,
+      "createdAt": "2026-12-01T05:38:58.885Z",
+      "updatedAt": "2026-12-01T05:41:07.443Z"
     },
     {
       "id": "684eec37-8fba-496e-882f-2db7583435e9",
