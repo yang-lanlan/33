@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-01T06:19:34.815Z",
+  "exportedAt": "2026-12-01T06:19:43.646Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "cc8beba6-56d7-4518-b92d-746f1a897017",
+      "date": "2026-12-01",
+      "name": "amazon",
+      "category": "百货",
+      "amount": 21,
+      "createdAt": "2026-12-01T05:35:19.501Z",
+      "updatedAt": "2026-12-01T06:19:43.557Z"
+    },
     {
       "id": "1bf71494-2e35-4bc1-a49a-5fd865ba658d",
       "date": "2026-12-01",
@@ -28,15 +37,6 @@
       "amount": 23,
       "createdAt": "2026-12-01T05:35:34.788Z",
       "updatedAt": "2026-12-01T05:35:34.788Z"
-    },
-    {
-      "id": "cc8beba6-56d7-4518-b92d-746f1a897017",
-      "date": "2026-12-01",
-      "name": "amazon",
-      "category": "百货",
-      "amount": 16,
-      "createdAt": "2026-12-01T05:35:19.501Z",
-      "updatedAt": "2026-12-01T05:35:19.501Z"
     },
     {
       "id": "7df6a2f7-620b-4589-9446-c112d0029a2f",
