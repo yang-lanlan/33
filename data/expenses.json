@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-01T05:41:14.559Z",
+  "exportedAt": "2026-12-01T06:19:34.815Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "1bf71494-2e35-4bc1-a49a-5fd865ba658d",
+      "date": "2026-12-01",
+      "name": "显示器支架",
+      "category": "百货",
+      "amount": 38,
+      "createdAt": "2026-12-01T06:19:34.725Z",
+      "updatedAt": "2026-12-01T06:19:34.725Z"
+    },
     {
       "id": "b636449b-cd29-47cd-b563-22bb25bf2e87",
       "date": "2026-12-01",
