@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-02T21:25:43.942Z",
+  "exportedAt": "2026-12-02T21:43:44.360Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "7461e5d2-f230-4915-bde0-4d34e4bb5105",
+      "date": "2026-12-02",
+      "name": "缺德舅",
+      "category": "食品",
+      "amount": 36,
+      "createdAt": "2026-12-02T21:43:44.271Z",
+      "updatedAt": "2026-12-02T21:43:44.271Z"
+    },
     {
       "id": "427ae822-fe94-474f-8404-70ba9bb4d753",
       "date": "2026-12-02",
