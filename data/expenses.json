@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-02T00:26:58.019Z",
+  "exportedAt": "2026-12-02T00:57:34.619Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -7888,6 +7888,14 @@
     }
   ],
   "specialRecords": [
+    {
+      "id": "3b6ab90f-add7-435f-ba8f-5d225ff98fe4",
+      "date": "2026-12-01",
+      "name": "申请费",
+      "amount": 105,
+      "createdAt": "2026-12-02T00:57:34.614Z",
+      "updatedAt": "2026-12-02T00:57:34.614Z"
+    },
     {
       "id": "031eaadf-9f45-4112-a8bf-bd26e7f15461",
       "date": "2026-12-01",
