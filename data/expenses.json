@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-02T00:57:34.619Z",
+  "exportedAt": "2026-12-02T03:11:33.713Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "f8922892-d385-469f-be64-42e0e912e031",
+      "date": "2026-12-02",
+      "name": "weee",
+      "category": "食品",
+      "amount": 41,
+      "createdAt": "2026-12-02T03:11:33.624Z",
+      "updatedAt": "2026-12-02T03:11:33.624Z"
+    },
     {
       "id": "8022e79e-e9de-40f5-8051-168110ef0e68",
       "date": "2026-12-01",
