@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-02T03:11:33.713Z",
+  "exportedAt": "2026-12-02T03:11:42.764Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -10,6 +10,15 @@
       "amount": 41,
       "createdAt": "2026-12-02T03:11:33.624Z",
       "updatedAt": "2026-12-02T03:11:33.624Z"
+    },
+    {
+      "id": "79c571d5-1f0d-4f95-97e5-c0691244d40a",
+      "date": "2026-12-01",
+      "name": "weee",
+      "category": "卖淫",
+      "amount": -20,
+      "createdAt": "2026-12-02T03:11:42.675Z",
+      "updatedAt": "2026-12-02T03:11:42.675Z"
     },
     {
       "id": "8022e79e-e9de-40f5-8051-168110ef0e68",
