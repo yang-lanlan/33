@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-03T18:13:40.200Z",
+  "exportedAt": "2026-12-03T22:29:34.457Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "13092885-dc73-4eb6-9909-d61e39087b52",
+      "date": "2026-12-03",
+      "name": "海鲜",
+      "category": "食品",
+      "amount": 36,
+      "createdAt": "2026-12-03T22:29:34.365Z",
+      "updatedAt": "2026-12-03T22:29:34.365Z"
+    },
     {
       "id": "de67ff77-1f01-4430-b2e4-97299a9ca7e0",
       "date": "2026-12-03",
