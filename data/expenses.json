@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-03T23:42:26.504Z",
+  "exportedAt": "2026-12-04T05:16:15.703Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "4cd932a6-76f1-44bb-a27e-b31b881c4254",
+      "date": "2026-12-04",
+      "name": "ck",
+      "category": "衣物",
+      "amount": 116,
+      "createdAt": "2026-12-04T05:16:15.628Z",
+      "updatedAt": "2026-12-04T05:16:15.628Z"
+    },
     {
       "id": "bd7b9720-5f70-4273-9e88-f3188d029da5",
       "date": "2026-12-03",
