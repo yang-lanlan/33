@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-05T04:38:14.861Z",
+  "exportedAt": "2026-12-05T06:35:37.474Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "e2746bd3-d8f0-45ee-aa81-edc34ef80648",
+      "date": "2026-12-05",
+      "name": "嫖娼",
+      "category": "娱乐",
+      "amount": 30,
+      "createdAt": "2026-12-05T06:35:37.395Z",
+      "updatedAt": "2026-12-05T06:35:37.395Z"
+    },
     {
       "id": "1d0f28bd-9a24-4c3a-9392-ac339b669077",
       "date": "2026-12-04",
