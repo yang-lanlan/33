@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-05T04:37:29.831Z",
+  "exportedAt": "2026-12-05T04:37:48.893Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "bd6ec3e9-36c0-4b83-859a-d15b24945a7c",
+      "date": "2026-12-04",
+      "name": "麻薯",
+      "category": "食品",
+      "amount": 20,
+      "createdAt": "2026-12-05T04:37:22.125Z",
+      "updatedAt": "2026-12-05T04:37:48.806Z"
+    },
     {
       "id": "1d0f28bd-9a24-4c3a-9392-ac339b669077",
       "date": "2026-12-04",
@@ -10,15 +19,6 @@
       "amount": 22,
       "createdAt": "2026-12-05T04:37:29.803Z",
       "updatedAt": "2026-12-05T04:37:29.803Z"
-    },
-    {
-      "id": "bd6ec3e9-36c0-4b83-859a-d15b24945a7c",
-      "date": "2026-12-04",
-      "name": "麻薯",
-      "category": "食品",
-      "amount": 21,
-      "createdAt": "2026-12-05T04:37:22.125Z",
-      "updatedAt": "2026-12-05T04:37:22.125Z"
     },
     {
       "id": "9b3a787a-e9e5-44a9-8c33-610ca124fd5d",
