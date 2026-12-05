@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-04T16:21:44.140Z",
+  "exportedAt": "2026-12-05T04:19:41.420Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "9b3a787a-e9e5-44a9-8c33-610ca124fd5d",
+      "date": "2026-12-04",
+      "name": "海底捞",
+      "category": "食品",
+      "amount": 46,
+      "createdAt": "2026-12-05T04:19:41.334Z",
+      "updatedAt": "2026-12-05T04:19:41.334Z"
+    },
     {
       "id": "15d6fcf5-bc93-4609-b3ad-2120943808e5",
       "date": "2026-12-04",
