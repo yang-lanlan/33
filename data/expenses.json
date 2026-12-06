@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-06T06:52:05.136Z",
+  "exportedAt": "2026-12-06T19:34:11.595Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "6d002e4c-eda8-456f-b413-a9008f7fc03b",
+      "date": "2026-12-06",
+      "name": "减肥针",
+      "category": "健康",
+      "amount": 25,
+      "createdAt": "2026-12-06T19:34:11.507Z",
+      "updatedAt": "2026-12-06T19:34:11.507Z"
+    },
     {
       "id": "a93ac9fc-d551-4ea3-a038-0a934239baa3",
       "date": "2026-12-06",
