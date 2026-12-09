@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-09T06:14:13.605Z",
+  "exportedAt": "2026-12-09T06:16:08.118Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -1209,6 +1209,15 @@
       "updatedAt": "2026-11-02T21:22:22.033Z"
     },
     {
+      "id": "ff9bc33a-03af-44bc-8823-23faa759ae36",
+      "date": "2026-10-31",
+      "name": "陪睡陪酒陪玩",
+      "category": "卖淫",
+      "amount": -318,
+      "createdAt": "2026-10-31T15:01:03.710Z",
+      "updatedAt": "2026-12-09T06:16:08.079Z"
+    },
+    {
       "id": "624d918e-e891-4ee1-94b6-f0ea9fc2eea4",
       "date": "2026-10-31",
       "name": "嫖娼",
@@ -1216,15 +1225,6 @@
       "amount": 570,
       "createdAt": "2026-10-31T14:58:20.197Z",
       "updatedAt": "2026-10-31T16:05:05.805Z"
-    },
-    {
-      "id": "ff9bc33a-03af-44bc-8823-23faa759ae36",
-      "date": "2026-10-31",
-      "name": "卖淫",
-      "category": "卖淫",
-      "amount": -318,
-      "createdAt": "2026-10-31T15:01:03.710Z",
-      "updatedAt": "2026-10-31T15:01:03.710Z"
     },
     {
       "id": "adfbf763-1b97-4898-ac81-b98ad6ea2662",
