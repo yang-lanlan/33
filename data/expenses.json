@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-09T19:45:31.318Z",
+  "exportedAt": "2026-12-09T20:41:06.160Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "860a8e06-8053-4f69-94f5-6e3a50ef6607",
+      "date": "2026-12-09",
+      "name": "奶茶",
+      "category": "食品",
+      "amount": 7,
+      "createdAt": "2026-12-09T20:41:06.072Z",
+      "updatedAt": "2026-12-09T20:41:06.072Z"
+    },
     {
       "id": "11ced187-e91b-4dda-b379-c9c77ffa7564",
       "date": "2026-12-09",
