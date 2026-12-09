@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-08T23:46:48.129Z",
+  "exportedAt": "2026-12-09T01:39:38.900Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "f18e7c18-328d-457f-bfd6-ad358033a7db",
+      "date": "2026-12-08",
+      "name": "定期利息",
+      "category": "卖淫",
+      "amount": -730,
+      "createdAt": "2026-12-09T01:39:38.811Z",
+      "updatedAt": "2026-12-09T01:39:38.811Z"
+    },
     {
       "id": "7bffa55a-9216-40a9-bb48-6d52cc503a70",
       "date": "2026-12-08",
