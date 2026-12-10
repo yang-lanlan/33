@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-10T22:46:24.183Z",
+  "exportedAt": "2026-12-10T22:54:41.395Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "bf907710-c02b-46cc-9724-35410d47fad4",
+      "date": "2026-12-10",
+      "name": "地铁",
+      "category": "交通",
+      "amount": 12.5,
+      "createdAt": "2026-12-10T22:54:41.306Z",
+      "updatedAt": "2026-12-10T22:54:41.306Z"
+    },
     {
       "id": "c4b7e5dd-7569-4ccc-b16a-7d6f2e198610",
       "date": "2026-12-10",
