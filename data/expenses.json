@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-11T06:31:17.408Z",
+  "exportedAt": "2026-12-11T16:05:57.323Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "1830f2e8-c7c4-4184-8c82-efa4c314a4d5",
+      "date": "2026-12-11",
+      "name": "麦当劳",
+      "category": "食品",
+      "amount": 3,
+      "createdAt": "2026-12-11T16:05:57.234Z",
+      "updatedAt": "2026-12-11T16:05:57.234Z"
+    },
     {
       "id": "d0aab6a6-5c04-496b-808b-48ca5f4d0ac0",
       "date": "2026-12-11",
