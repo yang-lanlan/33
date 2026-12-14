@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-14T21:03:51.288Z",
+  "exportedAt": "2026-12-14T21:04:08.968Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "ca33325e-4743-4ecc-a7a0-01d2a2cb641d",
+      "date": "2026-12-14",
+      "name": "星巴克",
+      "category": "食品",
+      "amount": 5,
+      "createdAt": "2026-12-14T21:04:08.879Z",
+      "updatedAt": "2026-12-14T21:04:08.879Z"
+    },
     {
       "id": "907ac31f-b44e-47bb-9a84-4ffa1e783982",
       "date": "2026-12-14",
