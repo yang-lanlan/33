@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-13T21:18:13.852Z",
+  "exportedAt": "2026-12-14T16:14:43.910Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "0a9647c9-e3ce-4096-ba17-98aac1b0938c",
+      "date": "2026-12-14",
+      "name": "挂号费",
+      "category": "健康",
+      "amount": 30,
+      "createdAt": "2026-12-14T16:14:43.823Z",
+      "updatedAt": "2026-12-14T16:14:43.823Z"
+    },
     {
       "id": "e65c464b-c99b-4747-9e24-9c947209305d",
       "date": "2026-12-13",
