@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-14T21:04:08.968Z",
+  "exportedAt": "2026-12-15T05:45:06.251Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "f56bf6a4-df86-4e08-9611-db1808fef092",
+      "date": "2026-12-14",
+      "name": "乱伦",
+      "category": "其他",
+      "amount": 25,
+      "createdAt": "2026-12-15T05:45:06.166Z",
+      "updatedAt": "2026-12-15T05:45:06.166Z"
+    },
     {
       "id": "ca33325e-4743-4ecc-a7a0-01d2a2cb641d",
       "date": "2026-12-14",
