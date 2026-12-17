@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-16T07:46:46.152Z",
+  "exportedAt": "2026-12-17T07:43:16.967Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -19,6 +19,15 @@
       "amount": 50,
       "createdAt": "2026-12-16T05:07:49.854Z",
       "updatedAt": "2026-12-16T05:07:49.854Z"
+    },
+    {
+      "id": "19a17311-33af-4147-85f5-a27e62b688cd",
+      "date": "2026-12-15",
+      "name": "陪睡",
+      "category": "卖淫",
+      "amount": -318,
+      "createdAt": "2026-12-17T07:43:16.925Z",
+      "updatedAt": "2026-12-17T07:43:16.925Z"
     },
     {
       "id": "f56bf6a4-df86-4e08-9611-db1808fef092",
