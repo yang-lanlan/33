@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-18T19:34:44.820Z",
+  "exportedAt": "2026-12-18T19:35:43.231Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "362321db-d0ea-4fda-ad3a-bdbbc31b46c9",
+      "date": "2026-12-18",
+      "name": "狼",
+      "category": "娱乐",
+      "amount": 40,
+      "createdAt": "2026-12-18T19:35:43.109Z",
+      "updatedAt": "2026-12-18T19:35:43.109Z"
+    },
     {
       "id": "c7f27b53-2b02-488c-bdbf-7b42fe906a84",
       "date": "2026-12-18",
