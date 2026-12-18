@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-18T21:28:20.976Z",
+  "exportedAt": "2026-12-18T23:10:29.879Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "2821a05b-04f5-4a9f-bbce-47e4cec4bb0d",
+      "date": "2026-12-18",
+      "name": "吸毒",
+      "category": "健康",
+      "amount": 4.5,
+      "createdAt": "2026-12-18T23:10:29.787Z",
+      "updatedAt": "2026-12-18T23:10:29.787Z"
+    },
     {
       "id": "0d14d4c9-8165-4cb8-9811-25172415dd52",
       "date": "2026-12-18",
