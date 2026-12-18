@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-18T06:27:16.064Z",
+  "exportedAt": "2026-12-18T19:34:44.820Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "c7f27b53-2b02-488c-bdbf-7b42fe906a84",
+      "date": "2026-12-18",
+      "name": "拉夫劳伦",
+      "category": "衣物",
+      "amount": 650,
+      "createdAt": "2026-12-18T19:34:44.697Z",
+      "updatedAt": "2026-12-18T19:34:44.697Z"
+    },
     {
       "id": "39765ad5-397c-4f71-af68-99cb487f6b6c",
       "date": "2026-12-18",
