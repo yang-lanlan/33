@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-18T06:26:59.011Z",
+  "exportedAt": "2026-12-18T06:27:16.064Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "39765ad5-397c-4f71-af68-99cb487f6b6c",
+      "date": "2026-12-18",
+      "name": "costco",
+      "category": "食品",
+      "amount": 401,
+      "createdAt": "2026-12-18T06:27:15.974Z",
+      "updatedAt": "2026-12-18T06:27:15.974Z"
+    },
     {
       "id": "4ec68ba8-8568-4f8b-ab41-5a9350cf9cbb",
       "date": "2026-12-17",
