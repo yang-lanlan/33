@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-20T04:56:13.243Z",
+  "exportedAt": "2026-12-20T04:56:22.290Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "454d1550-4fab-4619-8f33-f15f9872aa84",
+      "date": "2026-12-23",
+      "name": "酒店",
+      "category": "娱乐",
+      "amount": 89,
+      "createdAt": "2026-12-20T04:56:22.202Z",
+      "updatedAt": "2026-12-20T04:56:22.202Z"
+    },
     {
       "id": "b2d30240-beaa-4adc-98ed-8f0406af44fb",
       "date": "2026-12-22",
