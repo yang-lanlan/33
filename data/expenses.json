@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-22T15:05:03.578Z",
+  "exportedAt": "2026-12-22T15:05:11.938Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -19,6 +19,15 @@
       "amount": 89,
       "createdAt": "2026-12-20T04:56:22.202Z",
       "updatedAt": "2026-12-20T04:56:22.202Z"
+    },
+    {
+      "id": "e7e56b80-079c-4f32-acd2-3df6e64863cf",
+      "date": "2026-12-22",
+      "name": "大巴",
+      "category": "交通",
+      "amount": 36,
+      "createdAt": "2026-12-22T15:05:11.846Z",
+      "updatedAt": "2026-12-22T15:05:11.846Z"
     },
     {
       "id": "ef4e3c79-cc39-497b-b658-db470f6c9867",
