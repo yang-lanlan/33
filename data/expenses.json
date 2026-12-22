@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-22T21:39:06.895Z",
+  "exportedAt": "2026-12-22T21:46:43.771Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -19,6 +19,15 @@
       "amount": 89,
       "createdAt": "2026-12-20T04:56:22.202Z",
       "updatedAt": "2026-12-20T04:56:22.202Z"
+    },
+    {
+      "id": "a26ec9bd-7380-4e6e-951f-c8648c50feee",
+      "date": "2026-12-22",
+      "name": "米粉",
+      "category": "食品",
+      "amount": 25,
+      "createdAt": "2026-12-22T21:46:43.680Z",
+      "updatedAt": "2026-12-22T21:46:43.680Z"
     },
     {
       "id": "fc5ffdf4-54ce-41ea-8c3b-908e999640de",
