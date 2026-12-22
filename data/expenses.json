@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-22T15:05:11.938Z",
+  "exportedAt": "2026-12-22T21:39:06.895Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -19,6 +19,15 @@
       "amount": 89,
       "createdAt": "2026-12-20T04:56:22.202Z",
       "updatedAt": "2026-12-20T04:56:22.202Z"
+    },
+    {
+      "id": "fc5ffdf4-54ce-41ea-8c3b-908e999640de",
+      "date": "2026-12-22",
+      "name": "华夫饼",
+      "category": "食品",
+      "amount": 13,
+      "createdAt": "2026-12-22T21:39:06.805Z",
+      "updatedAt": "2026-12-22T21:39:06.805Z"
     },
     {
       "id": "e7e56b80-079c-4f32-acd2-3df6e64863cf",
