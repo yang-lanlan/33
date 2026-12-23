@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-23T19:54:56.794Z",
+  "exportedAt": "2026-12-23T23:28:02.199Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -10,6 +10,15 @@
       "amount": 89,
       "createdAt": "2026-12-20T04:56:28.773Z",
       "updatedAt": "2026-12-20T04:56:28.773Z"
+    },
+    {
+      "id": "f5ea4511-1bff-46c3-9bc3-66231137c28f",
+      "date": "2026-12-23",
+      "name": "可乐",
+      "category": "食品",
+      "amount": 4,
+      "createdAt": "2026-12-23T23:28:02.110Z",
+      "updatedAt": "2026-12-23T23:28:02.110Z"
     },
     {
       "id": "3dd4ba5f-ec74-4ae2-a5aa-01c619f899e8",
