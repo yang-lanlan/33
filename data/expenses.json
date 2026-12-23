@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-22T22:29:59.630Z",
+  "exportedAt": "2026-12-23T16:58:27.116Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -10,6 +10,15 @@
       "amount": 89,
       "createdAt": "2026-12-20T04:56:28.773Z",
       "updatedAt": "2026-12-20T04:56:28.773Z"
+    },
+    {
+      "id": "66e55a8e-59df-442d-ae7a-150b03a8cf43",
+      "date": "2026-12-23",
+      "name": "汉堡",
+      "category": "食品",
+      "amount": 12,
+      "createdAt": "2026-12-23T16:58:27.024Z",
+      "updatedAt": "2026-12-23T16:58:27.024Z"
     },
     {
       "id": "454d1550-4fab-4619-8f33-f15f9872aa84",
