@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-23T19:54:12.742Z",
+  "exportedAt": "2026-12-23T19:54:30.010Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
     {
@@ -145,15 +145,6 @@
       "amount": 4.5,
       "createdAt": "2026-12-18T23:10:29.787Z",
       "updatedAt": "2026-12-18T23:10:29.787Z"
-    },
-    {
-      "id": "0d14d4c9-8165-4cb8-9811-25172415dd52",
-      "date": "2026-12-18",
-      "name": "拉夫劳伦退货",
-      "category": "卖淫",
-      "amount": -30.5,
-      "createdAt": "2026-12-18T21:28:09.621Z",
-      "updatedAt": "2026-12-18T21:28:20.886Z"
     },
     {
       "id": "362321db-d0ea-4fda-ad3a-bdbbc31b46c9",
