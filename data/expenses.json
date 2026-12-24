@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-24T19:57:18.827Z",
+  "exportedAt": "2026-12-24T22:09:35.880Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "ab92335c-e2b8-4568-a13f-7f5ce29aeddc",
+      "date": "2026-12-24",
+      "name": "炒粉",
+      "category": "食品",
+      "amount": 35,
+      "createdAt": "2026-12-24T22:09:35.755Z",
+      "updatedAt": "2026-12-24T22:09:35.755Z"
+    },
     {
       "id": "840b749b-7899-4607-8e92-5f6a7a997b0d",
       "date": "2026-12-24",
