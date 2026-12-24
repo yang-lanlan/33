@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-24T22:09:35.880Z",
+  "exportedAt": "2026-12-24T22:24:43.523Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "4e9199d0-5259-402f-a4d2-6622da5344ff",
+      "date": "2026-12-24",
+      "name": "三明治",
+      "category": "食品",
+      "amount": 15.5,
+      "createdAt": "2026-12-24T22:24:43.395Z",
+      "updatedAt": "2026-12-24T22:24:43.395Z"
+    },
     {
       "id": "ab92335c-e2b8-4568-a13f-7f5ce29aeddc",
       "date": "2026-12-24",
