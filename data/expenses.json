@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-25T17:36:12.025Z",
+  "exportedAt": "2026-12-25T17:41:52.459Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "b9e8873a-a383-4d0b-be7b-0ee129f7a883",
+      "date": "2026-12-25",
+      "name": "小花园",
+      "category": "食品",
+      "amount": 24,
+      "createdAt": "2026-12-25T17:41:52.366Z",
+      "updatedAt": "2026-12-25T17:41:52.366Z"
+    },
     {
       "id": "26ff290c-3140-40e1-829e-2c89a9b3fdcb",
       "date": "2026-12-25",
