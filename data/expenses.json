@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-27T20:45:53.175Z",
+  "exportedAt": "2026-12-28T00:11:05.127Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "02ff9ccf-3e59-4d7a-bbff-989fe2baeec0",
+      "date": "2026-12-27",
+      "name": "茉莉奶白",
+      "category": "食品",
+      "amount": 16,
+      "createdAt": "2026-12-28T00:11:05.034Z",
+      "updatedAt": "2026-12-28T00:11:05.034Z"
+    },
     {
       "id": "bee1f8c4-3dc5-4f82-8dbf-9695372a72ea",
       "date": "2026-12-27",
