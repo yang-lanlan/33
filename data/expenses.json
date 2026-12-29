@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-29T15:34:28.846Z",
+  "exportedAt": "2026-12-29T17:11:29.431Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "8a33056b-a8e3-4ebe-bdbd-edcfaff1aefa",
+      "date": "2026-12-29",
+      "name": "aldi",
+      "category": "食品",
+      "amount": 51,
+      "createdAt": "2026-12-29T17:11:29.335Z",
+      "updatedAt": "2026-12-29T17:11:29.335Z"
+    },
     {
       "id": "7659538c-85a6-4dee-9497-74d5cf71c053",
       "date": "2026-12-29",
