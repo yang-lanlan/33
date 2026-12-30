@@ -1,7 +1,16 @@
 {
-  "exportedAt": "2026-12-30T16:29:19.170Z",
+  "exportedAt": "2026-12-30T16:29:25.584Z",
   "exchangeRate": "1 USD = 7 CNY",
   "records": [
+    {
+      "id": "648f356b-7e66-4baf-a48b-dc815820c88e",
+      "date": "2026-12-30",
+      "name": "拉面",
+      "category": "食品",
+      "amount": 19.5,
+      "createdAt": "2026-12-30T16:29:25.489Z",
+      "updatedAt": "2026-12-30T16:29:25.489Z"
+    },
     {
       "id": "26c15c61-d4b5-4a5c-9de6-76d5efc4516a",
       "date": "2026-12-30",
